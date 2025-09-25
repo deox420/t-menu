@@ -1,0 +1,20 @@
+python-telegram-bot
+python-dotenv
+
+# This is a simple requirements file for a Python project that uses the python-telegram-bot library.
+# It is used to install the dependencies required for the project.
+# You can install the dependencies by running the following command:
+# pip install -r requirements.txt
+# This will install the python-telegram-bot library and any other dependencies listed in this file.
+# Make sure to use a virtual environment to avoid conflicts with other projects.
+# You can create a virtual environment using the following command:
+# python -m venv venv
+# Activate the virtual environment:
+# source venv/bin/activate
+# Install the dependencies:
+# pip install -r requirements.txt
+# This will create a virtual environment named "venv" and install the dependencies in that environment.
+# You can then run your Python scripts within this virtual environment.
+# To deactivate the virtual environment, simply run:
+# deactivate
+# This will return you to your system's default Python environment.
